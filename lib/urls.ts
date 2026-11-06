@@ -41,6 +41,12 @@ export function socialHandle(s: Social): string {
   return u;
 }
 
+/** The site's public address, for the canonical link, sitemap and link previews. SITE_URL wins; on Vercel it falls back to the production domain. */
+export function siteUrl(): string {
+  const u = process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? 'https://' + process.env.VERCEL_PROJECT_PRODUCTION_URL : 'http://localhost:3000');
+  return u.replace(/\/+$/, '');
+}
+
 export function liUrl(u: string): string {
   u = String(u || '').trim(); if (!u) return '';
   if (/^https?:\/\//i.test(u)) return u;

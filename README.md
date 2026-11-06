@@ -27,6 +27,7 @@ That's fine on your computer, but on Vercel you need Supabase because the file s
 
    | Variable | Value |
    |---|---|
+   | `SITE_URL` | The public address, e.g. `https://sharandooganavar.vercel.app`. Used for the canonical link, `sitemap.xml` and link previews |
    | `ADMIN_PASSWORD` | A long password for `/admin` |
    | `SUPABASE_URL` | Supabase → Project Settings → API → Project URL |
    | `SUPABASE_SERVICE_ROLE_KEY` | Supabase → Project Settings → API → `service_role` key (server-only, never expose it) |

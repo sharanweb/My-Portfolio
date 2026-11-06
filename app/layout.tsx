@@ -7,6 +7,7 @@ import "./fonts.css";
 import { loadContent } from "@/lib/content";
 import { accentInfo } from "@/lib/accent";
 import { themeScript } from "@/lib/theme-script";
+import { safeUrl, siteUrl } from "@/lib/urls";
 
 const sans = Geist({ subsets: ["latin"], variable: "--nf-sans", display: "swap" });
 const mono = Geist_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--nf-mono", display: "swap" });
@@ -14,7 +15,15 @@ const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["nor
 
 export async function generateMetadata(): Promise<Metadata> {
   const d = await loadContent();
-  return { title: d.profile.name || "Portfolio", description: d.profile.bio || undefined };
+  const title = d.profile.name || "Portfolio", description = d.profile.bio || undefined;
+  const images = safeUrl(d.profile.avatar) ? [safeUrl(d.profile.avatar)] : undefined;
+  return {
+    title, description,
+    metadataBase: new URL(siteUrl()),
+    alternates: { canonical: "/" },
+    openGraph: { type: "website", url: "/", siteName: title, title, description, images },
+    twitter: { card: "summary", title, description, images },
+  };
 }
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
