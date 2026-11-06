@@ -13,23 +13,23 @@
     "initials": "SD",
     "role": "Senior Software Engineer",
     "company": "Wishtree Technologies LLP",
-    "headline": "I build web products that feel *effortless*.",
+    "headline": "I build tokenized-asset, analytics and *SaaS products*.",
     "rotatePrefix": "Specialising in",
     "rotating": [
-      "full-stack web apps",
-      "clean, scalable APIs",
-      "pixel-perfect interfaces",
-      "design systems"
+      "tokenized-asset platforms",
+      "analytics dashboards",
+      "React and Next.js frontends",
+      "Node.js and .NET APIs"
     ],
-    "bio": "Full-stack developer working across React, Node.js and the cloud. I turn complex requirements into clean, reliable software that teams enjoy maintaining.",
-    "location": "Pune, India",
+    "bio": "I'm a Senior Software Engineer with 4 years of experience building tokenized-asset, analytics and SaaS products with React, Next.js, TypeScript, Node.js and .NET. I've worked with clients including Assetera, Coupa, Blue Ridge and Dash2Labs.",
+    "location": "Karnataka, India",
     "timezone": "Asia/Kolkata",
     "tzLabel": "IST",
     "available": true,
     "availabilityText": "Open to new projects",
     "avatar": "",
-    "focus": "Full-stack web apps",
-    "yearsLabel": "3+ years",
+    "focus": "Tokenized-asset platforms",
+    "yearsLabel": "4 years",
     "resume": "",
     "ctaPrimary": "View my work",
     "ctaSecondary": "Get in touch",
@@ -37,16 +37,16 @@
   },
   "stats": [
     {
-      "value": "3+",
+      "value": "4",
       "label": "Years building"
     },
     {
-      "value": "12",
-      "label": "Projects shipped"
+      "value": "5",
+      "label": "Client products"
     },
     {
-      "value": "5",
-      "label": "Certifications"
+      "value": "2×",
+      "label": "TechFest winner"
     }
   ],
   "sections": [
@@ -72,7 +72,7 @@
       "nav": "Work",
       "eyebrow": "Selected work",
       "title": "Projects I have *built and shipped*.",
-      "subtitle": "A few things I am proud of. Open any card for the full story."
+      "subtitle": "Client products, award-winning internal tools and what I'm building now. Open any card for the full story."
     },
     {
       "id": "experience",
@@ -112,7 +112,7 @@
       "nav": "Socials",
       "eyebrow": "Find me online",
       "title": "Where I am *active*.",
-      "subtitle": "Follow along for writing, code and updates."
+      "subtitle": "Follow along for code and career updates."
     },
     {
       "id": "contact",
@@ -123,18 +123,21 @@
       "subtitle": "Reach me on whichever channel suits you, or send a message right here."
     }
   ],
-  "about": "I enjoy the full lifecycle of a feature: shaping the requirement with the client, designing the data model, building the API and finishing the interface with care.\n\nI like small pull requests, clear naming and tests that explain intent. Outside client work I mentor newer developers and contribute to our internal component library.",
+  "about": "I'm a Senior Software Engineer with 4 years of experience building web products across tokenized assets, supply chain analytics and SaaS. At Wishtree Technologies, I've worked with clients including Assetera, Coupa, Blue Ridge and Dash2Labs.\n\nMy work spans frontend and backend, using React, Next.js, TypeScript, Node.js and .NET. I've built portals from the ground up, created configurable analytics dashboards, migrated a production application from AngularJS to React, and published a component library to npm.\n\nI work directly with clients as well as building for them, from understanding requirements to delivery, and I've consistently received strong client feedback across my engagements.\n\nI also care about what makes software reliable over time, including performance, security, testing and reusable components. Most recently, I proposed a security hardening plan across three production portals.\n\nOutside client work, I enjoy building internal tools. I won TechFest at Wishtree twice, in 2023 and 2025, and I'm building ITX, an IT service management product, as a personal project.",
   "skills": [
     {
       "group": "Frontend",
       "items": [
-        "React",
+        "JavaScript",
         "TypeScript",
+        "React",
         "Next.js",
+        "Redux Toolkit",
+        "Zustand",
         "Tailwind CSS",
-        "Redux",
-        "HTML",
-        "CSS"
+        "Material UI",
+        "Storybook",
+        "AG Grid"
       ]
     },
     {
@@ -142,241 +145,326 @@
       "items": [
         "Node.js",
         "Express",
+        "Fastify",
+        "NestJS",
+        "ASP.NET Core",
+        ".NET",
+        "REST",
         "GraphQL",
+        "gRPC"
+      ]
+    },
+    {
+      "group": "Databases",
+      "items": [
         "PostgreSQL",
+        "SQL Server",
         "MongoDB",
         "Redis"
       ]
     },
     {
-      "group": "Platform & tools",
+      "group": "Cloud & DevOps",
       "items": [
-        "AWS",
+        "Azure Container Apps",
         "Docker",
+        "Kubernetes",
         "GitHub Actions",
+        "OpenTofu",
+        "CI/CD"
+      ]
+    },
+    {
+      "group": "Testing",
+      "items": [
         "Jest",
-        "Git",
-        "Figma"
+        "Vitest",
+        "React Testing Library",
+        "Playwright"
+      ]
+    },
+    {
+      "group": "Identity & Web3",
+      "items": [
+        "Keycloak",
+        "Entra ID",
+        "Stellar SDK"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "LLM integrations",
+        "GitHub Copilot",
+        "Claude Code"
       ]
     }
   ],
-  "learning": [
-    "Rust",
-    "Kubernetes",
-    "System design"
-  ],
-  "interests": [
-    "Travel",
-    "Reading",
-    "Exploring new cafes"
-  ],
+  "learning": [],
+  "interests": [],
   "projects": [
     {
-      "title": "Client Portal",
-      "summary": "A secure customer portal with role-based access, analytics dashboards and document workflows.",
-      "details": "Built the portal from scratch for a professional services client. Customers sign in to track engagements, upload documents and see live reporting. I owned the API design, the permission model and most of the React front end.",
+      "title": "Assetera",
+      "summary": "A tokenized real-world-asset platform. I built its tokenizer, issuer and marketplace portals.",
+      "details": "Assetera lets issuers tokenize real-world assets and list them on a marketplace. I work directly with the client, from requirements to delivery, and built several of the platform's portals from the ground up.",
       "highlights": [
-        "Role-based access with 5 permission tiers",
-        "Cut page load time by 48% with route-level code splitting",
-        "Audit log for every document action"
+        "Tokenizer Portal with Keycloak sign-in and token creation",
+        "Issuer Portal for listing tokens, and a marketplace catalogue where users register interest",
+        "Faster catalogue and trading pages, plus in-app notifications and a Timesheet Portal",
+        "Screening of newly added wallets and compliance checks for digital asset trading",
+        "Security hardening plan across three production portals: browser security headers, rate limiting and WAF protection"
       ],
       "tags": [
-        "React",
-        "Node.js",
-        "PostgreSQL",
-        "AWS"
+        "Keycloak"
       ],
       "status": "Live",
-      "year": "2025",
-      "role": "Lead developer",
+      "year": "2026",
+      "role": "Senior Software Engineer",
       "link": "",
       "repo": "",
       "hue": 222,
       "image": ""
     },
     {
-      "title": "Booking API",
-      "summary": "Scheduling and payments API handling availability, reminders and refunds across time zones.",
-      "details": "A REST API that powers booking for web and mobile clients. It handles recurring availability, payment capture and automated reminders.",
+      "title": "Blue Ridge UX2",
+      "summary": "A supply chain analytics platform with configurable widgets and drag-and-drop dashboards.",
+      "details": "UX2 is Blue Ridge's supply chain analytics platform. I built the widgets, the dashboard grid and the system that links widgets together, and contributed to the shared React design system.",
       "highlights": [
-        "Idempotent payment endpoints",
-        "Rate limiting and request tracing",
-        "92% test coverage"
+        "Custom widgets with configurable axes, filters and data operations",
+        "Grid-based dashboards with drag-and-drop placement, resizing and multi-widget layouts",
+        "Widget connections: clicking one widget filters the widgets linked to it",
+        "Contributions to the shared React design system"
       ],
       "tags": [
-        "Express",
-        "MongoDB",
-        "Redis",
-        "Jest"
+        "React",
+        "GraphQL",
+        "AG Grid"
       ],
       "status": "Live",
-      "year": "2024",
-      "role": "Backend developer",
+      "year": "2024–2026",
+      "role": "Software Engineer",
       "link": "",
       "repo": "",
       "hue": 158,
       "image": ""
     },
     {
-      "title": "Atlas UI Kit",
-      "summary": "A shared component library so internal products look and behave the same across teams.",
-      "details": "A typed React component library with documentation in Storybook, theming tokens and accessibility checks in CI.",
+      "title": "Coupa InvoiceSmash",
+      "summary": "An invoice-mapping application, migrated from AngularJS to React, Redux and TypeScript.",
+      "details": "InvoiceSmash maps fields on invoices for Coupa. I delivered the frontend migration from AngularJS to React, Redux and TypeScript, through production rollout and post-deployment support.",
       "highlights": [
-        "40+ accessible components",
-        "Light and dark themes from one token set",
-        "Visual regression tests"
+        "Full frontend migration from AngularJS, including production rollout and support",
+        "SVG manipulation and overlays for accurate field mapping and visual data validation",
+        "Rendering optimisations that improved overall performance"
       ],
       "tags": [
-        "TypeScript",
         "React",
-        "Storybook",
-        "Figma"
+        "Redux",
+        "TypeScript"
       ],
-      "status": "In progress",
-      "year": "2026",
-      "role": "Core contributor",
+      "status": "Live",
+      "year": "2024–2026",
+      "role": "Software Engineer",
       "link": "",
       "repo": "",
       "hue": 28,
+      "image": ""
+    },
+    {
+      "title": "AI Chatbot Component Library",
+      "summary": "A reusable AI chatbot UI library for Dash2Labs, published to npm.",
+      "details": "A component library that gives Dash2Labs products a consistent AI chat experience, built with React and TypeScript and bundled with Rollup.",
+      "highlights": [
+        "Reusable chat interfaces and action cards",
+        "Theming and responsive layouts",
+        "Published to npm"
+      ],
+      "tags": [
+        "React",
+        "TypeScript",
+        "Rollup"
+      ],
+      "status": "Shipped",
+      "year": "2022–2024",
+      "role": "Associate Software Engineer",
+      "link": "",
+      "repo": "",
+      "hue": 270,
+      "image": ""
+    },
+    {
+      "title": "ConTrack",
+      "summary": "A contract management tool with lifecycle tracking and valuation dashboards for sales teams.",
+      "details": "ConTrack brings contracts, clients and projects together, tracks each contract through its lifecycle, and gives sales teams dashboards with valuation insights. It won 1st place for innovation at Wishtree TechFest 2025.",
+      "highlights": [
+        "Contracts, clients and projects in one place",
+        "Contract lifecycle tracking",
+        "Dashboards with valuation insights for sales teams",
+        "1st place for innovation, Wishtree TechFest 2025"
+      ],
+      "tags": [
+        "React",
+        "NestJS",
+        "MongoDB"
+      ],
+      "status": "TechFest 2025 winner",
+      "year": "2025",
+      "role": "",
+      "link": "",
+      "repo": "",
+      "hue": 335,
+      "image": ""
+    },
+    {
+      "title": "IT Helpdesk",
+      "summary": "An IT ticketing tool with an admin portal and a statistics dashboard.",
+      "details": "An internal ticketing tool for faster IT support: employees raise tickets, admins manage them in a dedicated portal, and a statistics dashboard tracks resolution. It won Wishtree TechFest 2023.",
+      "highlights": [
+        "Ticket creation and tracking",
+        "Admin portal for managing tickets",
+        "Statistics dashboard",
+        "Winner, Wishtree TechFest 2023"
+      ],
+      "tags": [
+        "React"
+      ],
+      "status": "TechFest 2023 winner",
+      "year": "2023",
+      "role": "",
+      "link": "",
+      "repo": "",
+      "hue": 190,
+      "image": ""
+    },
+    {
+      "title": "ITX",
+      "summary": "An IT service management product that brings assets, approvals, helpdesk SLAs and procurement onto one timeline.",
+      "details": "A personal project: one place for IT teams to manage assets, approvals, helpdesk SLAs and procurement, all on a single timeline.",
+      "highlights": [
+        "Asset management",
+        "Approvals",
+        "Helpdesk SLAs",
+        "Procurement"
+      ],
+      "tags": [],
+      "status": "In progress",
+      "year": "2026",
+      "role": "Personal project",
+      "link": "",
+      "repo": "",
+      "hue": 45,
       "image": ""
     }
   ],
   "experience": [
     {
-      "role": "Software Developer",
-      "company": "Wishtree Technologies",
+      "role": "Senior Software Engineer",
+      "company": "Wishtree Technologies LLP",
       "type": "Full-time",
-      "start": "2024",
+      "start": "Oct 2026",
       "end": "Present",
-      "location": "Pune",
-      "summary": "Building and shipping full-stack features for international client projects.",
-      "points": [
-        "Own features end to end, from estimation to release",
-        "Review pull requests and mentor two junior developers",
-        "Introduced automated end-to-end tests to the release pipeline"
-      ]
-    },
-    {
-      "role": "Associate Software Developer",
-      "company": "Wishtree Technologies",
-      "type": "Full-time",
-      "start": "2022",
-      "end": "2024",
-      "location": "Pune",
-      "summary": "Worked across front end and API code on web applications for client teams.",
-      "points": [
-        "Built reusable React components used across three products",
-        "Wrote API integrations with payment and email providers"
-      ]
-    },
-    {
-      "role": "B.E. Computer Engineering",
-      "company": "University",
-      "type": "Education",
-      "start": "2018",
-      "end": "2022",
       "location": "",
-      "summary": "Foundations in data structures, databases and software engineering.",
+      "summary": "Building Assetera, a tokenized real-world-asset platform, working directly with the client.",
+      "points": [
+        "Work directly with clients to understand requirements and deliver solutions, consistently earning strong client feedback",
+        "Built the Tokenizer, Issuer and Timesheet portals and the marketplace catalogue",
+        "Proposed a security hardening plan across three production portals, covering browser security headers, rate limiting and WAF protection",
+        "Improved catalogue and trading page performance and added in-app notifications",
+        "Contributed to wallet screening and compliance checks for digital asset trading"
+      ]
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Wishtree Technologies LLP",
+      "type": "Full-time",
+      "start": "Oct 2024",
+      "end": "Sep 2026",
+      "location": "",
+      "summary": "Built supply chain analytics for Blue Ridge and led a frontend migration for Coupa.",
+      "points": [
+        "Built configurable analytics widgets and drag-and-drop dashboards for Blue Ridge's UX2, with React, GraphQL and AG Grid",
+        "Designed the widget connection system, so selecting data in one widget filters the widgets linked to it",
+        "Contributed to Blue Ridge's shared React design system",
+        "Delivered Coupa InvoiceSmash's migration from AngularJS to React, Redux and TypeScript, through production rollout and support",
+        "Built SVG overlays for invoice field mapping and optimised rendering performance"
+      ]
+    },
+    {
+      "role": "Associate Software Engineer",
+      "company": "Wishtree Technologies LLP",
+      "type": "Full-time",
+      "start": "Oct 2022",
+      "end": "Oct 2024",
+      "location": "",
+      "summary": "Built reusable UI and SaaS features for client products.",
+      "points": [
+        "Published an AI chatbot component library to npm for Dash2Labs, with React, TypeScript and Rollup",
+        "Developed MYSA SIS, a SaaS student information system, delivering user and plan management and progress tracking while improving performance"
+      ]
+    },
+    {
+      "role": "Full Stack Web Development",
+      "company": "Masai School",
+      "type": "Education",
+      "start": "Oct 2021",
+      "end": "May 2022",
+      "location": "",
+      "summary": "",
+      "points": []
+    },
+    {
+      "role": "Bachelor of Engineering",
+      "company": "Visvesvaraya Technological University",
+      "type": "Education",
+      "start": "Jun 2015",
+      "end": "Jul 2019",
+      "location": "",
+      "summary": "",
       "points": []
     }
   ],
   "achievements": [
     {
-      "title": "Hackathon Winner",
-      "org": "Company Innovation Hackathon",
+      "title": "Innovation Award, TechFest 2025",
+      "org": "Wishtree Technologies",
       "date": "2025",
       "badge": "1st place",
       "medal": "gold",
-      "description": "Built a working prototype of an AI-assisted support dashboard in 36 hours with a team of four.",
+      "description": "Won 1st place for innovation with ConTrack, a contract management tool with lifecycle tracking and valuation dashboards for sales teams.",
       "link": ""
     },
     {
-      "title": "Star Performer Award",
+      "title": "TechFest 2023 Winner",
       "org": "Wishtree Technologies",
-      "date": "2024",
-      "badge": "Quarterly",
-      "medal": "silver",
-      "description": "Recognised for delivering a critical client release ahead of schedule.",
-      "link": ""
-    },
-    {
-      "title": "Open Source Contributor",
-      "org": "Community",
       "date": "2023",
-      "badge": "",
-      "medal": "accent",
-      "description": "Merged fixes and documentation improvements into popular JavaScript libraries.",
+      "badge": "Winner",
+      "medal": "gold",
+      "description": "Won with IT Helpdesk, an IT ticketing tool with an admin portal and a statistics dashboard.",
       "link": ""
     }
   ],
-  "certifications": [
-    {
-      "name": "AWS Certified Cloud Practitioner",
-      "issuer": "Amazon Web Services",
-      "icon": "aws",
-      "date": "Mar 2025",
-      "credentialId": "",
-      "link": ""
-    },
-    {
-      "name": "Meta Front-End Developer",
-      "issuer": "Coursera",
-      "icon": "coursera",
-      "date": "Nov 2024",
-      "credentialId": "",
-      "link": ""
-    },
-    {
-      "name": "MongoDB Associate Developer",
-      "issuer": "MongoDB",
-      "icon": "mongodb",
-      "date": "Jun 2024",
-      "credentialId": "",
-      "link": ""
-    }
-  ],
+  "certifications": [],
   "socials": [
     {
       "platform": "linkedin",
-      "url": "",
+      "url": "https://www.linkedin.com/in/sharandooganavar",
       "handle": "",
       "description": "Career updates and posts",
       "metric": ""
     },
     {
       "platform": "github",
-      "url": "",
+      "url": "https://github.com/sharanweb",
       "handle": "",
       "description": "Code, side projects and contributions",
-      "metric": ""
-    },
-    {
-      "platform": "medium",
-      "url": "",
-      "handle": "",
-      "description": "Articles on frontend and engineering",
-      "metric": ""
-    },
-    {
-      "platform": "x",
-      "url": "",
-      "handle": "",
-      "description": "Quick thoughts and threads",
-      "metric": ""
-    },
-    {
-      "platform": "discord",
-      "url": "",
-      "handle": "",
-      "description": "Say hi in DMs",
       "metric": ""
     }
   ],
   "contact": {
-    "email": "sneha.kasar@wishtreetech.com",
+    "email": "sharan.d1997@gmail.com",
     "phone": "",
     "discord": "",
-    "address": "Pune, Maharashtra, India",
+    "address": "Karnataka, India",
     "note": "I usually reply within a day.",
     "form": true
   },
