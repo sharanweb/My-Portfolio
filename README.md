@@ -37,6 +37,8 @@ That's fine on your computer, but on Vercel you need Supabase because the file s
 
 4. Deploy, open `/admin`, and choose **Publish changes** once. That copies the content into Supabase. Until then the site shows `content/portfolio.json`.
 
+Supabase pauses free projects after 7 days without database activity, and the static home page never touches the database. `vercel.json` has a daily Vercel Cron Job that reads `/api/content`, which keeps the project awake.
+
 ## How it works
 
 | Path | What it is |
