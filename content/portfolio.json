@@ -123,7 +123,7 @@
       "subtitle": "Reach me on whichever channel suits you, or send a message right here."
     }
   ],
-  "about": "I'm a Senior Software Engineer with 4 years of experience building web products across tokenized assets, supply chain analytics and SaaS. At Wishtree Technologies, I've worked with clients including Assetera, Coupa, Blue Ridge and Dash2Labs.\n\nMy work spans frontend and backend, using React, Next.js, TypeScript, Node.js and .NET. I've built portals from the ground up, created configurable analytics dashboards, migrated a production application from AngularJS to React, and published a component library to npm.\n\nI work directly with clients as well as building for them, from understanding requirements to delivery, and I've consistently received strong client feedback across my engagements.\n\nI also care about what makes software reliable over time, including performance, security, testing and reusable components. Most recently, I proposed a security hardening plan across three production portals.\n\nOutside client work, I enjoy building internal tools. I won TechFest at Wishtree twice, in 2023 and 2025, and I'm building ITX, an IT service management product, as a personal project.",
+  "about": "I'm a Senior Software Engineer at Wishtree Technologies, building web products with React, Next.js, TypeScript, Node.js and .NET for clients including Assetera, Coupa, Blue Ridge and Dash2Labs.\n\nI work directly with clients, from requirements to delivery, and care about performance, security and reusable components. I'm currently doing a Forward Deployed Engineering course to grow the client-facing side of my work.",
   "skills": [
     {
       "group": "Frontend",
@@ -200,7 +200,9 @@
       ]
     }
   ],
-  "learning": [],
+  "learning": [
+    "Forward Deployed Engineering"
+  ],
   "interests": [],
   "projects": [
     {
@@ -394,7 +396,7 @@
       "company": "Wishtree Technologies LLP",
       "type": "Full-time",
       "start": "Oct 2022",
-      "end": "Oct 2024",
+      "end": "Sep 2024",
       "location": "",
       "summary": "Built reusable UI and SaaS features for client products.",
       "points": [

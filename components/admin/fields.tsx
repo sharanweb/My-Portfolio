@@ -7,7 +7,7 @@ import { useIcons } from "../context";
 
 export interface FieldSpec {
   k: string; l: string;
-  t?: 'text' | 'area' | 'lines' | 'comma' | 'icons' | 'hue' | 'upload' | 'select' | 'bool';
+  t?: 'text' | 'area' | 'lines' | 'comma' | 'icons' | 'hue' | 'upload' | 'pdf' | 'select' | 'bool';
   ph?: string; hint?: string; opts?: [string, string][]; half?: boolean; rows?: number;
 }
 
@@ -49,6 +49,10 @@ export function Field({ path, f, api }: { path: string; f: FieldSpec; api: Edito
     return <div className="field"><label>{f.l}</label><div className="upload-row"><span className="thumb">{url ? <img src={url} alt="" /> : 'None'}</span>
       <label className="btn btn-secondary btn-sm" style={{ cursor: 'pointer' }}><Icon name="upload" />Upload image<input type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/avif" hidden onChange={(e) => { const file = e.target.files?.[0]; if (file) api.upload(path, file); e.target.value = ''; }} /></label>
       {url ? <button className="btn btn-ghost btn-sm" type="button" onClick={() => api.set(path, '')}>Remove</button> : null}</div>{hint}</div>;
+  }
+  if (t === 'pdf') {
+    return <div className="field"><label htmlFor={id}>{f.l}</label><input className="input" id={id} value={v ?? ''} placeholder={f.ph || ''} onChange={(e) => api.set(path, e.target.value)} />
+      <div className="upload-row"><label className="btn btn-secondary btn-sm" style={{ cursor: 'pointer' }}><Icon name="upload" />Upload PDF<input type="file" accept="application/pdf" hidden onChange={(e) => { const file = e.target.files?.[0]; if (file) api.upload(path, file); e.target.value = ''; }} /></label></div>{hint}</div>;
   }
   if (t === 'hue') {
     const h = +v || 0;

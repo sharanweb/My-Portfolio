@@ -47,13 +47,13 @@ export function AdminApp({ initial, icons }: { initial: Data; icons: IconMap }) 
     get: (path) => getPath(draft, path),
     set: (path, v) => change((d) => setPath(d, path, v)),
     upload: async (path, file) => {
-      setStatus('Uploading image…');
+      setStatus('Uploading…');
       const fd = new FormData(); fd.append('file', file);
       try {
         const r = await fetch('/api/upload', { method: 'POST', body: fd });
         const j = await r.json().catch(() => ({}));
         if (!r.ok) throw new Error(j.error || 'Upload failed.');
-        change((d) => setPath(d, path, j.url)); toast('Image uploaded');
+        change((d) => setPath(d, path, j.url)); toast('Uploaded');
       } catch (e) { setStatus((e as Error).message); }
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
