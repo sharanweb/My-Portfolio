@@ -13,23 +13,23 @@
     "initials": "SD",
     "role": "Senior Software Engineer",
     "company": "Wishtree Technologies LLP",
-    "headline": "I build tokenized-asset, analytics and *SaaS products*.",
+    "headline": "I build web products that feel *effortless*.",
     "rotatePrefix": "Specialising in",
     "rotating": [
-      "tokenized-asset platforms",
+      "full-stack web apps",
       "analytics dashboards",
       "React and Next.js frontends",
       "Node.js and .NET APIs"
     ],
-    "bio": "I'm a Senior Software Engineer with 4 years of experience building tokenized-asset, analytics and SaaS products with React, Next.js, TypeScript, Node.js and .NET. I've worked with clients including Assetera, Coupa, Blue Ridge and Dash2Labs.",
+    "bio": "I'm a Senior Software Engineer with 4 years of experience building web products with React, Next.js, TypeScript, Node.js and .NET, for clients including Assetera, Coupa, Blue Ridge and Dash2Labs.",
     "location": "Karnataka, India",
     "timezone": "Asia/Kolkata",
     "tzLabel": "IST",
     "available": true,
     "availabilityText": "Open to new projects",
     "avatar": "",
-    "focus": "Tokenized-asset platforms",
-    "yearsLabel": "4 years",
+    "focus": "Full-stack web apps",
+    "yearsLabel": "4+ years",
     "resume": "https://drive.google.com/file/d/1F7IrvnfuPQJID6SPSAyT9wdXqZvx_2nk/view?usp=drive_link",
     "ctaPrimary": "View my work",
     "ctaSecondary": "Get in touch",
@@ -37,7 +37,7 @@
   },
   "stats": [
     {
-      "value": "4",
+      "value": "4+",
       "label": "Years building"
     },
     {
