@@ -30,7 +30,7 @@
     "avatar": "",
     "focus": "Full-stack web apps",
     "yearsLabel": "4+ years",
-    "resume": "https://drive.google.com/file/d/1F7IrvnfuPQJID6SPSAyT9wdXqZvx_2nk/view?usp=drive_link",
+    "resume": "https://dofwjepcxgftfiqdsxou.supabase.co/storage/v1/object/public/portfolio/1796738899523-c9eb64b9.pdf",
     "ctaPrimary": "View my work",
     "ctaSecondary": "Get in touch",
     "footer": "Designed and built with care."
@@ -225,7 +225,7 @@
       "link": "",
       "repo": "",
       "hue": 222,
-      "image": ""
+      "image": "https://dofwjepcxgftfiqdsxou.supabase.co/storage/v1/object/public/portfolio/1796738900414-9fe6b3d7.jpg"
     },
     {
       "title": "Blue Ridge UX2",
@@ -248,7 +248,7 @@
       "link": "",
       "repo": "",
       "hue": 158,
-      "image": ""
+      "image": "https://dofwjepcxgftfiqdsxou.supabase.co/storage/v1/object/public/portfolio/1796738900645-29edb591.jpg"
     },
     {
       "title": "Coupa InvoiceSmash",
@@ -270,7 +270,7 @@
       "link": "",
       "repo": "",
       "hue": 28,
-      "image": ""
+      "image": "https://dofwjepcxgftfiqdsxou.supabase.co/storage/v1/object/public/portfolio/1796738900868-40689396.jpg"
     },
     {
       "title": "AI Chatbot Component Library",
@@ -292,7 +292,7 @@
       "link": "",
       "repo": "",
       "hue": 270,
-      "image": ""
+      "image": "https://dofwjepcxgftfiqdsxou.supabase.co/storage/v1/object/public/portfolio/1796738901333-e9411aff.jpg"
     },
     {
       "title": "ConTrack",
@@ -315,7 +315,7 @@
       "link": "",
       "repo": "",
       "hue": 335,
-      "image": ""
+      "image": "https://dofwjepcxgftfiqdsxou.supabase.co/storage/v1/object/public/portfolio/1796738901540-b9f967a8.jpg"
     },
     {
       "title": "IT Helpdesk",
@@ -336,7 +336,7 @@
       "link": "",
       "repo": "",
       "hue": 190,
-      "image": ""
+      "image": "https://dofwjepcxgftfiqdsxou.supabase.co/storage/v1/object/public/portfolio/1796738903922-72ec0774.jpg"
     },
     {
       "title": "ITX",
@@ -355,7 +355,7 @@
       "link": "",
       "repo": "",
       "hue": 45,
-      "image": ""
+      "image": "https://dofwjepcxgftfiqdsxou.supabase.co/storage/v1/object/public/portfolio/1796738904300-776794fc.jpg"
     }
   ],
   "experience": [
